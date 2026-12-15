@@ -1,0 +1,13 @@
+target/
+build/
+*.class
+.idea/
+*.iml
+out/
+.vscode/
+*.log
+.env
+*.local.properties
+~$*
+documents/
+.omc/
